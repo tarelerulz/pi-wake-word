@@ -1,0 +1,6 @@
+# Your recordings and trained models stay on your machine: they are your voice.
+data/
+*.wav
+*.pt
+*.npz
+__pycache__/
