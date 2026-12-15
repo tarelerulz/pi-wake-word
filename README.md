@@ -151,3 +151,12 @@ python3 tests/test_wake.py       # ~1 minute; training tests are skipped without
 ## Licence
 
 MIT
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [oido-dictate-deb](https://github.com/tarelerulz/oido-dictate-deb): Debian packages for oido dictation on Raspberry Pi OS
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
+- [pi-code](https://github.com/tarelerulz/pi-code): small dependency-free agent CLI for a local llama.cpp server
